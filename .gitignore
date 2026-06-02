@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SpecStory transcripts
+.specstory/
+
+# Local scratch
+_scratch/
+*.tmp
+*.log
+
+# Local analysis outputs (real participant data should never be committed)
+analysis/
+transcripts/
+*.csv
+*.qsf
